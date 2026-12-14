@@ -4,9 +4,9 @@ description: >-
   Commits Git changes with standards-compliant messages (Conventional Commits,
   atomic commits, repository-matched style) while filtering out stray, junk,
   or sensitive files such as leftover .zip archives, extracted folders, build
-  artifacts, OS junk, and secrets. Use whenever the user asks to commit recent
-  Git changes, stage and commit work cleanly, or exclude leftover non-project
-  files before committing.
+  artifacts, OS junk, and secrets. Activate whenever the user says "clean git
+  commit", "cgc", or asks to commit recent Git changes cleanly without leftover
+  non-project files.
 ---
 
 # Standards-Compliant Git Commit Skill

@@ -69,27 +69,13 @@ Optional flags:
 
 ---
 
-## Ready-to-Use Prompts
+## Quick Trigger Prompts
 
-### Detailed Prompt (Persian)
-```text
-با استفاده از اسکیل git-commit تغییرات اخیر مخزن را به‌صورت استاندارد کامیت کن:
-1. ابتدا تمام تغییرات و فایل‌های untracked (حتی داخل پوشه‌ها) را بررسی کن و به هیچ وجه از git add . یا git add -A استفاده نکن.
-2. فایل‌های متفرقه و جا مانده (مثل فایل‌های zip/rar، فولدرهای اکسترکت‌شده، فایل‌های تکراری/موقت، خروجی بیلد، لاگ‌ها و فایل‌های حساس مثل .env و کلیدها) را از کامیت کنار بگذار و اگر فایل یا پوشه مشکوکی دیدی قبل از stage کردن بپرس (هیچ فایلی را بدون اجازه پاک نکن).
-3. اگر تغییرات شامل چند موضوع غیرمرتبط است، آن‌ها را به کامیت‌های Atomic مجزا تفکیک کن.
-4. پیام کامیت را مطابق سبک مخزن یا استاندارد Conventional Commits (عنوان امری، کوتاه، بدون نقطه پایانی و در صورت نیاز توضیح why/what در بدنه) بنویس.
-5. بدون --no-verify و بدون git push کامیت کن و در پایان خلاصه فایل‌های کامیت‌شده و فایل‌های نادیده‌گرفته‌شده را گزارش بده.
-```
-
-### Short Prompt (Persian)
-```text
-تغییرات اخیر گیت را با اسکیل git-commit و رعایت استانداردها کامیت کن؛ فایل‌های متفرقه (مثل zip، فولدرهای جا مانده یا فایل‌های حساس) را کامیت نکن و پوش هم نزن.
-```
-
-### Detailed Prompt (English)
-```text
-Use the git-commit skill to commit my recent changes cleanly: inspect all modified and expanded untracked files first (never run `git add .` or `git add -A`), exclude any stray/leftover files (such as `.zip` archives, extracted directories, temp/build artifacts, and `.env`/secrets) without deleting them, ask before staging ambiguous files, split unrelated changes into atomic commits with Conventional Commit messages, and report both committed and excluded files without pushing.
-```
+| Mode | Prompt | Notes |
+| :--- | :--- | :--- |
+| **Short Phrase** | `clean git commit` | Activates the full filtering + standard commit workflow |
+| **Acronym** | `cgc` | First letters of **C**lean **G**it **C**ommit |
+| **Persian** | `کامیت تمیز گیت` | معادل کوتاه فارسی برای فعال‌سازی اسکیل |
 
 ---
 
